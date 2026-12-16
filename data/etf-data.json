@@ -1,6 +1,6 @@
 {
   "success": true,
-  "timestamp": "2026-12-15T17:11:11.923Z",
+  "timestamp": "2026-12-16T08:13:14.658Z",
   "count": 261,
   "approvedCount": 76,
   "pendingCount": 182,
@@ -497,9 +497,9 @@
       "issuer": "Direxion",
       "etfName": "Direxion Daily Crypto Industry Bull 2X Shares",
       "filingType": "2x Leveraged ETF",
-      "filingDate": "2026-12-14",
+      "filingDate": "2026-12-15",
       "initialFilingDate": "2025-06-27",
-      "decisionDeadline": "2026-12-14",
+      "decisionDeadline": "2026-12-15",
       "status": "approved",
       "approvalOdds": 100,
       "notes": "已获SEC批准并开始交易",
@@ -510,7 +510,7 @@
       "source": "SEC EDGAR (Verified)",
       "cik": "0001424958",
       "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001424958",
-      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1424958/000114336226000510/MTLX121426.pdf"
+      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1424958/000119312526497696/d195004d485apos.htm"
     },
     {
       "id": "REKT-0001424958-0",
@@ -520,9 +520,9 @@
       "issuer": "Direxion",
       "etfName": "Direxion Daily Crypto Industry Bear 1X Shares",
       "filingType": "Inverse ETF",
-      "filingDate": "2026-12-14",
+      "filingDate": "2026-12-15",
       "initialFilingDate": "2025-06-27",
-      "decisionDeadline": "2026-12-14",
+      "decisionDeadline": "2026-12-15",
       "status": "approved",
       "approvalOdds": 100,
       "notes": "已获SEC批准并开始交易",
@@ -533,7 +533,7 @@
       "source": "SEC EDGAR (Verified)",
       "cik": "0001424958",
       "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001424958",
-      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1424958/000114336226000510/MTLX121426.pdf"
+      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1424958/000119312526497696/d195004d485apos.htm"
     },
     {
       "id": "FBTC-0001852317-0",
@@ -996,9 +996,9 @@
       "issuer": "Grayscale",
       "etfName": "Grayscale Stellar Lumens Trust",
       "filingType": "Spot ETF",
-      "filingDate": "2026-11-10",
+      "filingDate": "2026-12-15",
       "initialFilingDate": "2025-09-24",
-      "decisionDeadline": "2026-11-10",
+      "decisionDeadline": "2026-12-15",
       "status": "approved",
       "approvalOdds": 100,
       "notes": "已获SEC批准并开始交易",
@@ -1006,7 +1006,7 @@
       "source": "SEC EDGAR (Verified)",
       "cik": "0001761325",
       "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001761325",
-      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1761325/000176132526000010/gxlm-20260930.htm"
+      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1761325/000119312526497476/gxlm-20261210.htm"
     },
     {
       "id": "GTAO-0002029297-0",
@@ -1351,9 +1351,9 @@
       "issuer": "REX/Osprey",
       "etfName": "REX-Osprey XRP ETF",
       "filingType": "Spot ETF",
-      "filingDate": "2026-12-11",
-      "initialFilingDate": "2025-12-12",
-      "decisionDeadline": "2026-12-11",
+      "filingDate": "2026-12-15",
+      "initialFilingDate": "2025-12-16",
+      "decisionDeadline": "2026-12-15",
       "status": "approved",
       "approvalOdds": 100,
       "notes": "已获SEC批准并开始交易",
@@ -1361,7 +1361,7 @@
       "source": "SEC EDGAR (Verified)",
       "cik": "0001771146",
       "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001771146",
-      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1771146/000141783526000407/8A_Cert_OHNO.pdf"
+      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002526/etfot-form8xaairobellwethe.htm"
     },
     {
       "id": "BTCL-0001454889-0",
@@ -3359,7 +3359,7 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/2096385/000199937126000690/cyberhornet-s1_011226.htm"
     },
     {
-      "id": "undefined-0001805526-13",
+      "id": "undefined-0001805526-14",
       "cryptocurrency": "Multi-Crypto",
       "symbol": "PEND",
       "issuer": "DeFi",
@@ -3508,10 +3508,29 @@
       "source": "SEC EDGAR (Verified)",
       "cik": "0001460702",
       "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001460702",
-      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226056790/xslF345X06/ownership.xml"
+      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226056922/xslF345X06/ownership.xml"
     },
     {
-      "id": "undefined-0001460702-18",
+      "id": "undefined-0001460702-2",
+      "cryptocurrency": "Multi-Crypto",
+      "symbol": "PEND",
+      "issuer": "FF",
+      "etfName": "AIxCrypto Holdings, Inc.",
+      "filingType": "Spot ETF",
+      "filingDate": "2026-12-15",
+      "initialFilingDate": "2015-03-23",
+      "decisionDeadline": "待通过",
+      "status": "pending",
+      "approvalOdds": 70,
+      "notes": "审批进行中",
+      "constituents": null,
+      "source": "SEC EDGAR (Verified)",
+      "cik": "0001460702",
+      "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001460702",
+      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226056919/xslF345X06/ownership.xml"
+    },
+    {
+      "id": "undefined-0001460702-22",
       "cryptocurrency": "Multi-Crypto",
       "symbol": "PEND",
       "issuer": "FF",
@@ -3530,7 +3549,7 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226041886/forms-1a.htm"
     },
     {
-      "id": "undefined-0001460702-20",
+      "id": "undefined-0001460702-24",
       "cryptocurrency": "Multi-Crypto",
       "symbol": "PEND",
       "issuer": "FF",
@@ -3549,7 +3568,7 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226041428/forms-1a.htm"
     },
     {
-      "id": "undefined-0001460702-22",
+      "id": "undefined-0001460702-26",
       "cryptocurrency": "Multi-Crypto",
       "symbol": "PEND",
       "issuer": "FF",
@@ -3568,7 +3587,7 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226040228/xslF345X06/ownership.xml"
     },
     {
-      "id": "undefined-0001460702-24",
+      "id": "undefined-0001460702-28",
       "cryptocurrency": "Multi-Crypto",
       "symbol": "PEND",
       "issuer": "FF",
@@ -3585,25 +3604,6 @@
       "cik": "0001460702",
       "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001460702",
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226039049/forms-1a.htm"
-    },
-    {
-      "id": "undefined-0001460702-29",
-      "cryptocurrency": "Multi-Crypto",
-      "symbol": "PEND",
-      "issuer": "FF",
-      "etfName": "AIxCrypto Holdings, Inc.",
-      "filingType": "Spot ETF",
-      "filingDate": "2026-07-27",
-      "initialFilingDate": "2015-03-23",
-      "decisionDeadline": "待通过",
-      "status": "pending",
-      "approvalOdds": 70,
-      "notes": "审批进行中",
-      "constituents": null,
-      "source": "SEC EDGAR (Verified)",
-      "cik": "0001460702",
-      "secLink": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001460702",
-      "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226034816/forms-1.htm"
     },
     {
       "id": "undefined-0002063380-18",
@@ -4661,7 +4661,7 @@
       "etfName": "TIAA-CREF FUNDS",
       "filingType": "Spot ETF",
       "filingDate": "2026-11-12",
-      "initialFilingDate": "2024-09-27",
+      "initialFilingDate": "2024-10-01",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4680,7 +4680,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4699,7 +4699,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4718,7 +4718,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4737,7 +4737,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4756,7 +4756,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4775,7 +4775,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4794,7 +4794,7 @@
       "etfName": "Tidal Trust II",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-03",
-      "initialFilingDate": "2025-12-12",
+      "initialFilingDate": "2025-12-15",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4806,14 +4806,14 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1924868/000199937126026832/datatricks-485bxt_120326.htm"
     },
     {
-      "id": "undefined-0001650149-6",
+      "id": "undefined-0001650149-7",
       "cryptocurrency": "Multi-Crypto ( Sentinel Detected )",
       "symbol": "MUL",
       "issuer": "Trust for Advised Portfolios",
       "etfName": "Trust for Advised Portfolios",
       "filingType": "Spot ETF",
       "filingDate": "2026-12-04",
-      "initialFilingDate": "2021-08-24",
+      "initialFilingDate": "2021-08-25",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4825,14 +4825,14 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1650149/000089418926032327/ck0001650149-20261204.htm"
     },
     {
-      "id": "undefined-0001650149-36",
+      "id": "undefined-0001650149-37",
       "cryptocurrency": "Multi-Crypto ( Sentinel Detected )",
       "symbol": "MUL",
       "issuer": "Trust for Advised Portfolios",
       "etfName": "Trust for Advised Portfolios",
       "filingType": "Spot ETF",
       "filingDate": "2026-10-19",
-      "initialFilingDate": "2021-08-24",
+      "initialFilingDate": "2021-08-25",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
@@ -4844,14 +4844,14 @@
       "latestFilingLink": "https://www.sec.gov/Archives/edgar/data/1650149/000089418926029444/genevasmidcapgrowthfund-48.htm"
     },
     {
-      "id": "undefined-0001650149-39",
+      "id": "undefined-0001650149-40",
       "cryptocurrency": "Multi-Crypto ( Sentinel Detected )",
       "symbol": "MUL",
       "issuer": "Trust for Advised Portfolios",
       "etfName": "Trust for Advised Portfolios",
       "filingType": "Spot ETF",
       "filingDate": "2026-09-21",
-      "initialFilingDate": "2021-08-24",
+      "initialFilingDate": "2021-08-25",
       "decisionDeadline": "待通过",
       "status": "pending",
       "approvalOdds": 70,
