@@ -1,12 +1,12 @@
 {
   "success": true,
-  "timestamp": "2026-12-19T09:43:16.286Z",
+  "timestamp": "2026-12-19T15:15:45.691Z",
   "count": 262,
   "approvedCount": 76,
   "pendingCount": 183,
   "deniedCount": 3,
   "knownIssuersCount": 87,
-  "discoveredCount": 191,
+  "discoveredCount": 190,
   "issuerProductCounts": {
     "BlackRock/iShares": 3,
     "Grayscale": 17,
